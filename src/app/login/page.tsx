@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { connection } from "next/server";
 import { redirect } from "next/navigation";
+import DevCredit from "@/components/DevCredit";
 import { readSession } from "@/lib/auth";
 import { og, SITE_NAME } from "@/lib/site";
 import LoginForm from "./LoginForm";
@@ -24,6 +25,7 @@ export default async function LoginPage(props: PageProps<"/login">) {
   return (
     <main className="auth">
       <LoginForm initialHandle={handle} />
+      <DevCredit />
     </main>
   );
 }

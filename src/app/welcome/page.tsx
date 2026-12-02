@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Icon, { type IconName } from "@/components/Icon";
 import { Wordmark } from "@/components/Brand";
+import DevCredit from "@/components/DevCredit";
 import { og } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -94,6 +95,10 @@ export default function WelcomePage() {
         </Link>
         <p className="small muted">Таны бүх зурвас, зураг зөвхөн та хоёрт л харагдана.</p>
       </section>
+
+      <footer className="welcome-foot">
+        <DevCredit />
+      </footer>
     </main>
   );
 }

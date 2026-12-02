@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { connection } from "next/server";
 import { redirect } from "next/navigation";
+import DevCredit from "@/components/DevCredit";
 import { readSession } from "@/lib/auth";
 import SignupForm from "./SignupForm";
 
@@ -12,6 +13,7 @@ export default async function SignupPage() {
   return (
     <main className="auth">
       <SignupForm />
+      <DevCredit />
     </main>
   );
 }

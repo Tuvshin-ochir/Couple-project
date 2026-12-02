@@ -5347,3 +5347,40 @@ dialog::backdrop {
   font-family: var(--sans);
   font-size: 13px;
 }
+
+/* «Developed by 7uvshu» — хуудас бүрийн хамгийн доор, нам гүмхэн */
+.dev-credit {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.dev-credit a {
+  color: var(--text-2);
+  font-weight: 600;
+  text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 0.25s ease, color 0.2s;
+}
+
+.dev-credit a:hover,
+.dev-credit a:focus-visible {
+  color: var(--rose);
+  background-size: 100% 1px;
+}
+
+.welcome-foot {
+  margin-top: 36px;
+}
+
+/* Нэвтрэх/бүртгүүлэх: карт голдоо, гарын үсэг доороо */
+.auth {
+  grid-template-rows: 1fr auto;
+}
+
+.auth .dev-credit {
+  margin: 0;
+  padding-bottom: env(safe-area-inset-bottom);
+}

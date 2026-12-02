@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import Live from "@/components/Live";
 import { parseBg } from "@/lib/backgrounds";
 import { Heart } from "@/components/Brand";
+import DevCredit from "@/components/DevCredit";
 import { BootLoader } from "@/components/Loader";
 import Sidebar from "@/components/Sidebar";
 import { getCtx } from "@/lib/ctx";
@@ -46,6 +47,7 @@ async function Shell({ children }: { children: React.ReactNode }) {
           {names.a} <Heart size={12} /> {names.b}
           {together >= 0 && <span> · {together.toLocaleString("en-US")} хоног хамтдаа</span>}
         </footer>
+        <DevCredit />
       </main>
       <Live me={me} names={names} vapidKey={vapidPublicKey()} />
     </div>
